@@ -1,0 +1,7 @@
+﻿# 渲染/调试产物
+_preview.png
+_draw.py
+_t.py
+*.tmp
+.DS_Store
+Thumbs.db
