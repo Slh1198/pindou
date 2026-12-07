@@ -1,0 +1,41 @@
+拼豆色卡数据来源与许可
+========================
+
+本目录下的 mard221.json 与 mard221.js 中的色号、HEX、RGB 数据，来自：
+
+  https://github.com/HansBug/pindou-color-data
+  （子目录 mard-221-github）
+
+  MIT License
+  Copyright (c) 2026 HansBug
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this data and associated documentation files (the "Data"), to deal
+  in the Data without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Data, and to permit persons to whom the Data is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Data.
+
+  THE DATA IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+  FROM, OUT OF OR IN CONNECTION WITH THE DATA OR THE USE OR OTHER DEALINGS
+  IN THE DATA.
+
+
+使用时的两条实务提醒
+--------------------
+
+1. 商标：MARD 是品牌名称。可以写「支持 MARD 221 色」「兼容 MARD 色号」这类
+   描述性说明；不要写「MARD 官方」「官方授权」，也不要使用对方的 logo。
+
+2. 图纸内容：色卡数据本身没问题，但把别人的照片、动漫角色、明星形象转成
+   图纸去售卖，会涉及肖像权与著作权。只接本人照片和自家宠物最稳。
+
+
+本工具本体（index.html）为自写代码，无附加限制。
